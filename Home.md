@@ -14,3 +14,7 @@ set SASS_BINARY_PATH=D:/WorkCode/win32-x64-46_binding.node //PATH=后面是的�
 npm i node-sass -D --verbose
 1
 接下来你就会发现node-sass安装成功。
+
+
+
+npm rebuild node-sass
